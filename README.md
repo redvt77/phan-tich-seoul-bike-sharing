@@ -26,17 +26,6 @@ python -m src.download_data
    Tai `AIR_HOUR_2017.csv` va `AIR_HOUR_2018.csv` tu muc file download, sau do dat vao `data/raw/`.
    Du lieu nay co trung binh theo gio va cac chat o nhiem, bao gom PM2.5. Chi giu cac dong trong khoang 2017-12-01 den 2018-11-30 khi ghep voi bike data.
 
-**Khong commit file raw/processed lon len Git.** Dung Git LFS hoac kho luu tru du lieu rieng neu nhom can chia se file.
-
-## Quy tac Git bat buoc
-- Cam push truc tiep len `main`.
-- Moi thanh vien lam tren branch ca nhan: `feature/<ten>-<cong-viec>`.
-- Push branch len remote, tao Pull Request vao `main`.
-- Chi merge sau khi nhom review va chap thuan.
-- Bat buoc bat branch protection cho `main`, bat PR review va chan force-push.
-- Khong commit data, ket qua phan tich, notebook output lon.
-- Moi thanh vien tu commit tren branch minh; khong tao commit thay nguoi khac de can bang so luong.
-
 ## Quy trinh lam viec
 ```bash
 git switch -c feature/<ten>-setup
