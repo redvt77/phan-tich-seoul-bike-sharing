@@ -74,7 +74,7 @@ Bộ dữ liệu Seoul Bike Sharing Demand từ UCI được cấp phép theo **
           Nhóm lựa chọn đề tài này vì các lý do:
           - Giá trị ngoài đời thưc : cho thấy các yếu tố ảnh hưởng đến nhu cầu người dùng và hỗ trợ cho việc phân bố hàng hóa hay dịch vụ
           - Sự đa chiều của data set : dùng nhiều loại dữ liệu phân bố theo các nhóm như dữ liệu giao thông , thời tiết
-          - Giá trị phân tích:  Có thể áp dụng thống kê mô tả, trực quan hóa, phân tích tương quan và phân tích chuỗi thời gian.
-          - Giá trị dự đoán: Có thể xây dựng và so sánh các mô hình hồi quy, Random Forest và các phương pháp học máy khác.
+          - Kinh nghiệm phân tích:  Có thể áp dụng thống kê mô tả, trực quan hóa, phân tích tương quan và phân tích chuỗi thời gian.
+          - kinh nghiệm dự đoán: Có thể xây dựng và so sánh các mô hình hồi quy, Random Forest và các phương pháp học máy khác.
           - Tính ứng dụng: Cung cấp góc nhìn về mối liên hệ giữa môi trường với hành vi sử dụng phương tiện giao thông xanh
      
