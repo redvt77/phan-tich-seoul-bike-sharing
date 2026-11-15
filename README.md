@@ -23,7 +23,7 @@ python -m src.download_data
    DOI: 10.24432/C5F62R (CC BY 4.0).
 2. Seoul air quality hourly data:
    https://data.seoul.go.kr/dataList/OA-2218/S/1/datasetView.do
-   Tai `AIR_HOUR_2017.csv` va `AIR_HOUR_2018.csv` tu muc file download, sau do dat vao `data/raw/`.
+   Tai `일별평균대기오염도_2018.csv` va `일별평균대기오염도_2017.xlsx` tu muc file download, sau do dat vao `data/raw/`.
    Du lieu nay co trung binh theo gio va cac chat o nhiem, bao gom PM2.5. Chi giu cac dong trong khoang 2017-12-01 den 2018-11-30 khi ghep voi bike data.
 
 ## Quy trinh lam viec
